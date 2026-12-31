@@ -1,0 +1,53 @@
+# Python / PyTorch
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Raw datasets & local outputs (never commit full benchmark datasets)
+data/
+benchmarks/
+merged_dataset/
+dataSet_images/
+runs/
+outputs/
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+!assets/*.png
+!assets/*.jpg
+
+# Block ALL model weight checkpoints from public tracking (provided upon request)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Local manuscripts, drafts, and private research notes
+*.docx
+*.pdf
+*.tex
+*.caj
+*.bib.bak
+experimental_evidence/
+references_papers/
+references_pdf/
+paper_sivp_manuscript/
+
+# OS / IDE / secrets
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+*.key
+*.pem

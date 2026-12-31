@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use DCMG-Net, its released weights, or reference modules in your research, please cite our paper below."
+title: "DCMG-Net: Dual-Branch Cross-Modal Gated Network with Numerically Stable Optimization for Robust Visible-Infrared Object Detection"
+type: software
+authors:
+  - family-names: Guo
+    given-names: Jianqiang
+    affiliation: "College of Information Engineering, Zhejiang Ocean University"
+    email: "2023210706231@zjou.edu.cn"
+  - family-names: Chen
+    given-names: Ziyi
+    affiliation: "College of Information Engineering, Zhejiang Ocean University"
+  - family-names: Liu
+    given-names: Junjie
+    affiliation: "College of Information Engineering, Zhejiang Ocean University"
+  - family-names: Xu
+    given-names: Kun
+    affiliation: "College of Naval Architecture and Maritime Affairs, Zhejiang Ocean University"
+  - family-names: Guo
+    given-names: Longxuan
+    affiliation: "College of Petrochemical Engineering and Environment, Zhejiang Ocean University"
+doi: "10.51244/IJRSI.2026.1310000102"
+url: "https://rsisinternational.org/journals/ijrsi/article.php?id=20050"
+repository-code: "https://github.com/3512055/DCMG-Net"
+license: MIT
+preferred-citation:
+  type: article
+  title: "DCMG-Net: Dual-Branch Cross-Modal Gated Network with Numerically Stable Optimization for Robust Visible-Infrared Object Detection"
+  authors:
+    - family-names: Guo
+      given-names: Jianqiang
+    - family-names: Chen
+      given-names: Ziyi
+    - family-names: Liu
+      given-names: Junjie
+    - family-names: Xu
+      given-names: Kun
+    - family-names: Guo
+      given-names: Longxuan
+  journal: "International Journal of Research and Scientific Innovation (IJRSI)"
+  volume: 13
+  issue: 10
+  start: 1321
+  end: 1337
+  year: 2026
+  doi: "10.51244/IJRSI.2026.1310000102"
+  url: "https://rsisinternational.org/journals/ijrsi/article.php?id=20050"

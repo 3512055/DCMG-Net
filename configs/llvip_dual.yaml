@@ -1,0 +1,13 @@
+# Sanitized dataset configuration for LLVIP (Dual RGB-IR Mode)
+# Download LLVIP from the official repository: https://github.com/bupt-ai-cz/LLVIP
+# Place the dataset under ./data/llvip following datasets/README.md
+
+path: ./data/llvip
+train: images/visible/train
+val: images/visible/test
+test: images/visible/test
+
+channels: 4
+
+names:
+  0: person

@@ -1,0 +1,17 @@
+# Sanitized dataset configuration for DroneVehicle (Dual RGB-IR Mode)
+# Download DroneVehicle from the official repository: https://github.com/VisDrone/DroneVehicle
+# Place the dataset under ./data/dronevehicle following datasets/README.md
+
+path: ./data/dronevehicle
+train: images/visible/train
+val: images/visible/val
+test: images/visible/test
+
+channels: 4
+
+names:
+  0: car
+  1: truck
+  2: bus
+  3: van
+  4: freight_car
